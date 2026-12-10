@@ -8,11 +8,15 @@
 
 ## 介面預覽
 
+**六路相機運作畫面**
+
+[![六路相機從不同角度拍攝工件，運作介面顯示各路判定結果](docs/images/run-page-inspection.png)](docs/images/run-page-inspection.png)
+
 | 執行介面 | 運控介面 |
 | --- | --- |
 | [![執行介面，五路相機畫面和觸發計數](docs/images/run-page.png)](docs/images/run-page.png) | [![運控介面，板卡即時狀態、控制區和軸參數](docs/images/motion-page.png)](docs/images/motion-page.png) |
 
-點選圖片可查看原圖。繁體中文的欄位名稱對應畫面上的簡體中文標籤。截圖拍攝時相機和運控板卡均處於離線狀態。
+點選圖片可查看原圖。表格中的兩張介面截圖拍攝於相機和運控板卡離線時。繁體中文的欄位名稱對應畫面上的簡體中文標籤。
 
 ## 功能與相容範圍
 

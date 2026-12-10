@@ -8,11 +8,15 @@
 
 ## 界面预览
 
+**六路相机运行效果**
+
+[![六路相机从不同角度拍摄工件，运行界面显示各路判定结果](docs/images/run-page-inspection.png)](docs/images/run-page-inspection.png)
+
 | 运行界面 | 运控界面 |
 | --- | --- |
 | [![运行界面，五路相机画面和触发计数](docs/images/run-page.png)](docs/images/run-page.png) | [![运控界面，板卡实时状态、控制区和轴参数](docs/images/motion-page.png)](docs/images/motion-page.png) |
 
-点击图片可查看原图。截图拍摄时相机和运控板卡均处于离线状态。
+点击图片可查看原图。表格中的两张界面截图拍摄于相机和运控板卡离线时。
 
 ## 功能与适配范围
 

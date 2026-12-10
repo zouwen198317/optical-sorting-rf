@@ -8,11 +8,15 @@ This system has been used in dozens of optical sorting projects. As parts pass t
 
 ## Interface preview
 
+**Six-camera inspection in operation**
+
+[![Six camera views of a part from different angles, with the inspection result for each view](docs/images/run-page-inspection.png)](docs/images/run-page-inspection.png)
+
 | Operation screen | Motion control screen |
 | --- | --- |
 | [![Operation screen showing five camera views and trigger counts](docs/images/run-page.png)](docs/images/run-page.png) | [![Motion control screen showing live controller status, controls, and axis parameters](docs/images/motion-page.png)](docs/images/motion-page.png) |
 
-Click either screenshot to view it at full size. The cameras and motion controller were offline when the screenshots were taken. The English names of controls in this document refer to the Chinese labels shown in the application.
+Click any screenshot to view it at full size. The two screenshots in the table were taken with the cameras and motion controller offline. The English names of controls in this document refer to the Chinese labels shown in the application.
 
 ## Features and supported hardware
 
