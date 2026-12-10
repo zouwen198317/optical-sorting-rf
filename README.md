@@ -162,6 +162,4 @@ cmake --build build --config Release --parallel
 
 ## 联系方式
 
-**东莞市元井智能科技有限公司**
-
 技术联系人：18046991280

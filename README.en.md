@@ -162,6 +162,4 @@ If this project has helped you, you can make a voluntary donation by scanning th
 
 ## Contact
 
-**东莞市元井智能科技有限公司**
-
 Technical contact: 18046991280
