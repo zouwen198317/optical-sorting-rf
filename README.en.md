@@ -169,3 +169,5 @@ If this project has helped you, you can make a voluntary donation by scanning ei
 ## Contact
 
 Technical contact: 18046991280
+
+**Open to opportunities: Machine vision software development**

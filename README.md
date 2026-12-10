@@ -169,3 +169,5 @@ cmake --build build --config Release --parallel
 ## 联系方式
 
 技术联系人：18046991280
+
+**寻找机会：视觉软件开发**

@@ -169,3 +169,5 @@ cmake --build build --config Release --parallel
 ## 聯絡方式
 
 技術聯絡人：18046991280
+
+**尋找機會：視覺軟體開發**
