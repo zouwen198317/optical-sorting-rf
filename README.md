@@ -142,4 +142,4 @@ cmake --build build --config Release --parallel
 
 ## 许可
 
-项目源码的开源许可证待权利方确认。Dear ImGui 和 ImPlot 采用 MIT，tinyxml2 采用 zlib 许可证，DSEG 数码管字体的 SIL Open Font License 1.1 随字体提供。厂商 SDK 适用各自的许可条款。
+项目源码采用 [MIT 许可证](LICENSE)，版权归东莞市元井智能科技所有。Dear ImGui 和 ImPlot 采用 MIT，tinyxml2 采用 zlib 许可证，DSEG 数码管字体的 SIL Open Font License 1.1 随字体提供。厂商 SDK 适用各自的许可条款。
