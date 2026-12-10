@@ -1,4 +1,4 @@
-# 光学筛选机视觉筛选系统
+# 光学筛选机或玻璃转盘机
 
 **简体中文** · [繁體中文](README.zh-TW.md) · [English](README.en.md)
 
