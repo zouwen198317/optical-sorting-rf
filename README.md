@@ -154,6 +154,12 @@ cmake --build build --config Release --parallel
 
 项目源码采用 [MIT 许可证](LICENSE)。Dear ImGui 和 ImPlot 采用 MIT，tinyxml2 采用 zlib 许可证，DSEG 数码管字体的 SIL Open Font License 1.1 随字体提供。厂商 SDK 适用各自的许可条款。
 
+## 支持开源
+
+开源不易。如果这个项目对你有帮助，欢迎用微信扫码随心乐捐，支持项目持续维护和后续尺寸测量功能的开源。感谢支持！
+
+<a href="docs/images/wechat-pay-donation.png"><img src="docs/images/wechat-pay-donation.png" alt="微信支付乐捐收款二维码" width="320"></a>
+
 ## 联系方式
 
 **东莞市元井智能科技有限公司**
