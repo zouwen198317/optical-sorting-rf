@@ -160,9 +160,11 @@ cmake --build build --config Release --parallel
 
 ## 支持开源
 
-开源不易。如果这个项目对你有帮助，欢迎用微信扫码随心乐捐，支持项目持续维护和后续尺寸测量功能的开源。感谢支持！
+开源不易。如果这个项目对你有帮助，欢迎用微信或支付宝扫码随心乐捐，支持项目持续维护和后续尺寸测量功能的开源。感谢支持！
 
-<a href="docs/images/wechat-pay-donation.png"><img src="docs/images/wechat-pay-donation.png" alt="微信支付乐捐收款二维码" width="320"></a>
+| 微信支付 | 支付宝 |
+| --- | --- |
+| <a href="docs/images/wechat-pay-donation.png"><img src="docs/images/wechat-pay-donation.png" alt="微信支付乐捐收款二维码" width="320"></a> | <a href="docs/images/alipay-donation.png"><img src="docs/images/alipay-donation.png" alt="支付宝乐捐收款二维码" width="320"></a> |
 
 ## 联系方式
 

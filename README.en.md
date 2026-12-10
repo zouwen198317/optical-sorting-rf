@@ -160,9 +160,11 @@ The project source is available under the [MIT License](LICENSE). Dear ImGui and
 
 ## Support the project
 
-If this project has helped you, you can make a voluntary donation by scanning the QR code with WeChat Pay. Your support helps maintain the project and prepare the dimensional measurement features for open-source release. Thank you!
+If this project has helped you, you can make a voluntary donation by scanning either QR code with WeChat Pay or Alipay. Your support helps maintain the project and prepare the dimensional measurement features for open-source release. Thank you!
 
-<a href="docs/images/wechat-pay-donation.png"><img src="docs/images/wechat-pay-donation.png" alt="WeChat Pay QR code for voluntary donations" width="320"></a>
+| WeChat Pay | Alipay |
+| --- | --- |
+| <a href="docs/images/wechat-pay-donation.png"><img src="docs/images/wechat-pay-donation.png" alt="WeChat Pay QR code for voluntary donations" width="320"></a> | <a href="docs/images/alipay-donation.png"><img src="docs/images/alipay-donation.png" alt="Alipay QR code for voluntary donations" width="320"></a> |
 
 ## Contact
 
