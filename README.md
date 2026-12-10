@@ -1,8 +1,16 @@
 # 光学筛选机视觉筛选系统
 
-**东莞市元井智能科技** · 玻璃转盘机筛选系统
+玻璃转盘机筛选系统
 
 本项目用于转盘式光学筛选设备。这套系统已在几十个光学筛选项目中实际应用。在物料经过各工位时，系统触发工业相机采图，使用 RF-DETR 做目标检测，将各工位结果按件号归总，再由运控板卡按配置执行分选。参考处理速度为 **每分钟 600 件以内**，实际速度取决于图像分辨率、显卡性能、相机路数和工位节拍。
+
+## 界面预览
+
+| 运行界面 | 运控界面 |
+| --- | --- |
+| [![运行界面，五路相机画面和触发计数](docs/images/run-page.png)](docs/images/run-page.png) | [![运控界面，板卡实时状态、控制区和轴参数](docs/images/motion-page.png)](docs/images/motion-page.png) |
+
+点击图片可查看原图。截图拍摄时相机和运控板卡均处于离线状态。
 
 ## 功能与适配范围
 
@@ -142,4 +150,10 @@ cmake --build build --config Release --parallel
 
 ## 许可
 
-项目源码采用 [MIT 许可证](LICENSE)，版权归东莞市元井智能科技所有。Dear ImGui 和 ImPlot 采用 MIT，tinyxml2 采用 zlib 许可证，DSEG 数码管字体的 SIL Open Font License 1.1 随字体提供。厂商 SDK 适用各自的许可条款。
+项目源码采用 [MIT 许可证](LICENSE)。Dear ImGui 和 ImPlot 采用 MIT，tinyxml2 采用 zlib 许可证，DSEG 数码管字体的 SIL Open Font License 1.1 随字体提供。厂商 SDK 适用各自的许可条款。
+
+## 联系方式
+
+**东莞市元井智能科技有限公司**
+
+技术联系人：18046991280
